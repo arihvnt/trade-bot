@@ -1,0 +1,7 @@
+2026-06-01 21:14:12 | DEBUG    | client | Logger initialised. Log file: logs\trading_bot_20260601_211412.log
+2026-06-01 21:14:12 | DEBUG    | orders | Logger initialised. Log file: logs\trading_bot_20260601_211412.log
+2026-06-01 21:14:12 | DEBUG    | cli | Logger initialised. Log file: logs\trading_bot_20260601_211412.log
+2026-06-01 21:14:12 | INFO     | orders | Placing LIMIT SELL order | symbol=BTCUSDT qty=0.001 price=70000.0
+2026-06-01 21:14:12 | DEBUG    | client | → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1780328652416, 'signature': '***'}
+2026-06-01 21:14:12 | DEBUG    | client | ← HTTP 200 | body: {"orderId":13708661742,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"pvf5bsYQTyRp2fkYXVBkvP","price":"70000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"up
+2026-06-01 21:14:12 | INFO     | orders | Order placed successfully | orderId=13708661742 status=NEW executedQty=0.0000

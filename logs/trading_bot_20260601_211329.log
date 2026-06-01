@@ -1,0 +1,7 @@
+2026-06-01 21:13:29 | DEBUG    | client | Logger initialised. Log file: logs\trading_bot_20260601_211329.log
+2026-06-01 21:13:29 | DEBUG    | orders | Logger initialised. Log file: logs\trading_bot_20260601_211329.log
+2026-06-01 21:13:29 | DEBUG    | cli | Logger initialised. Log file: logs\trading_bot_20260601_211329.log
+2026-06-01 21:13:29 | INFO     | orders | Placing LIMIT SELL order | symbol=BTCUSDT qty=0.001 price=50000.0
+2026-06-01 21:13:29 | DEBUG    | client | → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC', 'timestamp': 1780328609755, 'signature': '***'}
+2026-06-01 21:13:29 | DEBUG    | client | ← HTTP 400 | body: {"code":-4024,"msg":"Limit price can't be lower than 67720.88."}
+2026-06-01 21:13:29 | ERROR    | orders | API error placing order: Binance API Error -4024: Limit price can't be lower than 67720.88.

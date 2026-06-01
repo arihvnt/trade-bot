@@ -1,0 +1,3 @@
+2026-06-01 13:07:25 | DEBUG    | client | Logger initialised. Log file: logs/trading_bot_20260601_130725.log
+2026-06-01 13:07:25 | DEBUG    | orders | Logger initialised. Log file: logs/trading_bot_20260601_130725.log
+2026-06-01 13:07:25 | DEBUG    | cli | Logger initialised. Log file: logs/trading_bot_20260601_130725.log

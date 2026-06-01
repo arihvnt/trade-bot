@@ -1,0 +1,7 @@
+2026-06-01 21:13:10 | DEBUG    | client | Logger initialised. Log file: logs\trading_bot_20260601_211310.log
+2026-06-01 21:13:10 | DEBUG    | orders | Logger initialised. Log file: logs\trading_bot_20260601_211310.log
+2026-06-01 21:13:10 | DEBUG    | cli | Logger initialised. Log file: logs\trading_bot_20260601_211310.log
+2026-06-01 21:13:10 | INFO     | orders | Placing MARKET BUY order | symbol=BTCUSDT qty=0.001
+2026-06-01 21:13:10 | DEBUG    | client | → POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780328590758, 'signature': '***'}
+2026-06-01 21:13:11 | DEBUG    | client | ← HTTP 200 | body: {"orderId":13708585318,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"ZSzomw7P9V1psxsSX2K2qe","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-06-01 21:13:11 | INFO     | orders | Order placed successfully | orderId=13708585318 status=NEW executedQty=0.0000
